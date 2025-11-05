@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Bill Gates - Exposición</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #d6e6f2; /* Azul pastel */
+    margin: 0;
+    padding: 20px;
+    color: #1a3d6d;
+  }
+  .container {
+    background-color: #f0f8ff; /* fondo blanco azulado */
+    border-radius: 15px;
+    max-width: 900px;
+    margin: auto;
+    padding: 30px;
+    box-shadow: 0 8px 16px rgba(26, 61, 109, 0.2);
+  }
+  .header {
+    background-color: #7ea9e1; /* azul pastel más saturado */
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 25px;
+  }
+  .header img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid white;
+  }
+  .header div {
+    font-weight: bold;
+  }
+  .header h1 {
+    font-size: 2.2rem;
+    margin: 0;
+    color: #003366;
+  }
+  .header p {
+    margin: 5px 0 0 0;
+    font-size: 1.1rem;
+    color: #133a6f;
+  }
+
+  .content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    color: #1a3d6d;
+  }
+  .content h2 {
+    font-size: 1.3rem;
+    border-bottom: 2px solid #7ea9e1;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+  }
+  .section {
+    line-height: 1.5;
+  }
+  .section ul {
+    padding-left: 20px;
+  }
+  .section ul li {
+    margin-bottom: 12px;
+  }
+
+  .medios img {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 10px;
+  }
+
+  .redes ul li, .trayectoria ul li {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 10px;
+  }
+  .redes ul li::before {
+    content: "•";
+    color: #4a7ebd;
+    font-weight: bold;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+  }
+  @media (max-width: 700px) {
+    .content {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Bill_Gates_2018.jpg/440px-Bill_Gates_2018.jpg" alt="Bill Gates" />
+      <div>
+        <h1>BILL GATES</h1>
+        <p>Co-Fundador de Microsoft y Filántropo Global</p>
+      </div>
+    </header>
+    <div class="content">
+      <section class="section que-comunica">
+        <h2>¿Qué comunica?</h2>
+        <h3>Imagen personal</h3>
+        <ul>
+          <li>Proyección de inteligencia, análisis y responsabilidad social.</li>
+          <li>Transmite confianza y compromiso con la innovación tecnológica y filantropía.</li>
+        </ul>
+        <h3>Forma de hablar</h3>
+        <ul>
+          <li>Clara, pausada, didáctica y accesible, explicando conceptos complejos de tecnología y salud.</li>
+          <li>Uso de ejemplos y datos que generan credibilidad.</li>
+        </ul>
+      </section>
+
+      <section class="section redes">
+        <h2>Redes Sociales</h2>
+        <ul>
+          <li><strong>Estrategia comunicativa:</strong> Liderazgo intelectual en tecnología, salud global y clima.</li>
+          <li><strong>Transparencia con su público:</strong> Comparte información sobre avances filantrópicos y científicos.</li>
+        </ul>
+      </section>
+
+      <section class="section trayectoria">
+        <h2>Trayectoria profesional</h2>
+        <ul>
+          <li>Co-fundó Microsoft y revolucionó la informática personal.</li>
+          <li>Promueve la innovación tecnológica y la filantropía a través de la Fundación Bill y Melinda Gates.</li>
+          <li>Referente global en educación, salud pública y cambio climático.</li>
+        </ul>
+      </section>
+
+      <section class="section medios">
+        <h2>Medios de comunicación</h2>
+        <p>Los medios destacan a Bill Gates como un genio de la tecnología y uno de los filántropos más influyentes, resaltando su aporte a la difusión de energías renovables y el combate a enfermedades globales.</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Bill_Gates_-_Bloomberg_%282016%29_cropped.jpg" alt="Artículo Bill Gates en medios" />
+      </section>
+    </div>
+  </div>
+</body>
+</html>
